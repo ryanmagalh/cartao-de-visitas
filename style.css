@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(2, 0, 97);
+    font-family: Arial, sans-serif;
+}
+
+.cartao{
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    padding: 30px;
+    width: 330px;   
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.foto-perfil {
+    width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 15px auto;
+  display: block;      
+}
+
+h1{
+    margin: 0;
+    font-size: 22px;
+    color: #222;
+}
+
+.cargo{
+    color: #777;
+    margin-top: 4px;
+    margin-bottom: 20px;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px ;
+}
+
+p{
+    color: #444;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.botao-linkedin {
+    display: block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.botao-linkedin:hover {
+    background-color: #005f8c;
+}
+
+.botao-github {
+    display: block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #24292e;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.botao-github:hover {
+    background-color: #444d56;
+}
